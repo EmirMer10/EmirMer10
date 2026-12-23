@@ -14,10 +14,12 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 - **Yaşam:** kariyer, sağlık, aile ve miras
 - **Rakipler:** kendi tarzıyla oynayan 9 zengin
 
-| | |
-|---|---|
-| <img src="gorseller/ana-ekran.jpg" alt="Servet ana ekranı"> | <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği"> |
-| <img src="gorseller/zenginler-listesi.jpg" alt="En Zenginler Listesi"> | <img src="gorseller/siyaset.jpg" alt="Siyaset bölümü"> |
+<p align="center">
+  <img src="gorseller/ana-ekran.jpg" alt="Servet ana ekranı" width="49%">
+  <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği" width="49%">
+  <img src="gorseller/zenginler-listesi.jpg" alt="En Zenginler Listesi" width="49%">
+  <img src="gorseller/siyaset.jpg" alt="Siyaset bölümü" width="49%">
+</p>
 
 **Şu an:** v24 hazır. Oyunun yeni görünümü ve karakterleri üzerinde çalışıyorum.<br>
 **Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.

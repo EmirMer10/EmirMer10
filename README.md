@@ -2,7 +2,7 @@
 
 # Merhaba, ben Emir
 
-Ege Üniversitesi'nde Tarım Makineleri ve Teknolojileri Mühendisliği okuyorum. Bir yandan da **Servet** adında bir ekonomi ve strateji oyunu geliştiriyorum.
+Ege Üniversitesi'nde Tarım Makineleri ve Teknolojileri Mühendisliği okuyorum. Bir yandan da **Servet** adında bir ekonomi oyunu geliştiriyorum.
 
 ## Servet
 
@@ -35,4 +35,4 @@ Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
 
 ---
 
-*In English: I'm Emir, an agricultural machinery engineering student at Ege University in Türkiye. I'm making Servet, a turn-based economy and strategy game.*
+*In English: I'm Emir, an agricultural machinery engineering student at Ege University in Türkiye. I'm making Servet, a turn-based economy game.*

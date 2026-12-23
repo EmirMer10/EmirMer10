@@ -1,0 +1,36 @@
+<img src="gorseller/kapak.jpg" alt="Emir Mercan, Servet oyununun yapımcısı" width="100%">
+
+# Merhaba, ben Emir
+
+Ege Üniversitesi'nde Tarım Makineleri ve Teknolojileri Mühendisliği okuyorum. Bir yandan da **Servet** adında bir ekonomi ve strateji oyunu geliştiriyorum.
+
+## Servet
+
+Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir oyun. Her hafta tek tek yaşanıyor; ne yapacağına tamamen sen karar veriyorsun.
+
+- **Yatırım:** hisse, emtia, kripto, tahvil ve emlak
+- **İşletme:** 7 sektör, personel, ortaklık ve halka arz
+- **Güç:** siyaset, seçimler, ihaleler ve medya
+- **Yaşam:** kariyer, sağlık, aile ve miras
+- **Rakipler:** kendi tarzıyla oynayan 9 zengin
+
+| | |
+|---|---|
+| <img src="gorseller/ana-ekran.jpg" alt="Servet ana ekranı"> | <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği"> |
+| <img src="gorseller/zenginler-listesi.jpg" alt="En Zenginler Listesi"> | <img src="gorseller/siyaset.jpg" alt="Siyaset bölümü"> |
+
+**Şu an:** v24 hazır. Oyunun yeni görünümü ve karakterleri üzerinde çalışıyorum.<br>
+**Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
+
+Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
+
+## Projede kullanılanlar
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+
+---
+
+*In English: I'm Emir, an agricultural machinery engineering student at Ege University in Türkiye. I'm making Servet, a turn-based economy and strategy game.*

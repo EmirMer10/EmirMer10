@@ -15,13 +15,13 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 - **Rakipler:** kendi tarzıyla oynayan 9 zengin
 
 <p align="center">
-  <img src="gorseller/ana-ekran.jpg" alt="Servet ana ekranı" width="49%">
   <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği" width="49%">
+  <img src="gorseller/banka.jpg" alt="Banka sekmesi" width="49%">
+  <img src="gorseller/isletmeler.jpg" alt="İşletmeler sekmesi" width="49%">
   <img src="gorseller/zenginler-listesi.jpg" alt="En Zenginler Listesi" width="49%">
-  <img src="gorseller/siyaset.jpg" alt="Siyaset bölümü" width="49%">
 </p>
 
-**Şu an:** v24 hazır. Oyunun yeni görünümü ve karakterleri üzerinde çalışıyorum.<br>
+**Şu an:** v25 hazır, bütün oyun yeni görünümüne kavuştu. Şimdi karakterler üzerinde çalışıyorum.<br>
 **Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

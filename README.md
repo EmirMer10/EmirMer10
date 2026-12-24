@@ -12,7 +12,7 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 - **İşletme:** 7 sektör, personel, ortaklık ve halka arz
 - **Güç:** siyaset, seçimler, ihaleler ve medya
 - **Yaşam:** kariyer, sağlık, aile ve miras
-- **Rakipler:** kendi tarzıyla oynayan 10 zengin
+- **Rakipler:** kendi tarzı ve haberleri olan 10 zengin
 
 <p align="center">
   <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği" width="49%">
@@ -23,7 +23,7 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
   <img src="gorseller/hayat.jpg" alt="Hayat sekmesi" width="49%">
 </p>
 
-**Şu an:** v26 hazır, onuncu rakip Vera Işıldar oyuna katıldı. Şimdi karakterlerin portreleri çiziliyor.<br>
+**Şu an:** v27 hazır, on rakip artık kendi haberleriyle yaşıyor. Şimdi karakterlerin portreleri çiziliyor.<br>
 **Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

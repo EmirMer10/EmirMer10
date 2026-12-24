@@ -12,16 +12,18 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 - **İşletme:** 7 sektör, personel, ortaklık ve halka arz
 - **Güç:** siyaset, seçimler, ihaleler ve medya
 - **Yaşam:** kariyer, sağlık, aile ve miras
-- **Rakipler:** kendi tarzıyla oynayan 9 zengin
+- **Rakipler:** kendi tarzıyla oynayan 10 zengin
 
 <p align="center">
   <img src="gorseller/portfoy.jpg" alt="Portföy ve servet grafiği" width="49%">
+  <img src="gorseller/emlak.jpg" alt="Emlak sekmesi" width="49%">
   <img src="gorseller/banka.jpg" alt="Banka sekmesi" width="49%">
   <img src="gorseller/isletmeler.jpg" alt="İşletmeler sekmesi" width="49%">
   <img src="gorseller/zenginler-listesi.jpg" alt="En Zenginler Listesi" width="49%">
+  <img src="gorseller/hayat.jpg" alt="Hayat sekmesi" width="49%">
 </p>
 
-**Şu an:** v25 hazır, bütün oyun yeni görünümüne kavuştu. Şimdi karakterler üzerinde çalışıyorum.<br>
+**Şu an:** v26 hazır, onuncu rakip Vera Işıldar oyuna katıldı. Şimdi karakterlerin portreleri çiziliyor.<br>
 **Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

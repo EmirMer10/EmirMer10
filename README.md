@@ -27,8 +27,8 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 
 Seçilebilen sekiz karakter ve on rakip. Her karakter oyun boyunca yaşlanacak.
 
-**Şu an:** 18 karakterin portresi, 24 ses ve yedi müzik hazır. Rakipler ve sesler v28 ile oyuna giriyor.<br>
-**Sırada:** tam boy karakter seçme ekranı, animasyonlar, ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
+**Şu an:** 18 karakterin portresi, 24 ses ve yedi müzik hazır. Hepsi v28 ile oyuna giriyor.<br>
+**Sırada:** animasyonlar, ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
 

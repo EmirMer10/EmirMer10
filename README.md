@@ -23,8 +23,12 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
   <img src="gorseller/hayat.jpg" alt="Hayat sekmesi" width="49%">
 </p>
 
-**Şu an:** v27 hazır, on rakip artık kendi haberleriyle yaşıyor. Şimdi karakterlerin portreleri çiziliyor.<br>
-**Sırada:** ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
+<img src="gorseller/karakterler.jpg" alt="Sekiz oyuncu karakteri ve on rakip" width="100%">
+
+Seçilebilen sekiz karakter ve on rakip. Her karakter oyun boyunca yaşlanacak.
+
+**Şu an:** 18 karakterin portresi, 24 ses ve yedi müzik hazır. Hepsi v28 ile oyuna giriyor.<br>
+**Sırada:** animasyonlar, ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
 

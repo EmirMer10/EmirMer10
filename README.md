@@ -23,12 +23,14 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
   <img src="gorseller/hayat.jpg" alt="Hayat sekmesi" width="49%">
 </p>
 
+<img src="gorseller/karakter-secimi.jpg" alt="Karakter seçme ekranı" width="100%">
+
 <img src="gorseller/karakterler.jpg" alt="Sekiz oyuncu karakteri ve on rakip" width="100%">
 
-Seçilebilen sekiz karakter ve on rakip. Her karakter oyun boyunca yaşlanacak.
+Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karşında on rakip var.
 
-**Şu an:** 18 karakterin portresi, 24 ses ve yedi müzik hazır. Hepsi v28 ile oyuna giriyor.<br>
-**Sırada:** animasyonlar, ayrıntılı rakipler ve kendi ekranı olan büyük işletmeler.
+**Şu an:** son sürüm v28. Portreler, yeni sesler ve müzikler oyunda; sıradaki sürümün animasyonları ve çizimleri hazırlanıyor.<br>
+**Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
 

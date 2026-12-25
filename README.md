@@ -29,7 +29,11 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 
 Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karşında on rakip var.
 
-**Şu an:** son sürüm v28. Portreler, yeni sesler ve müzikler oyunda; sıradaki sürümün animasyonları ve çizimleri hazırlanıyor.<br>
+<img src="gorseller/kutlamalar.jpg" alt="Büyük anlardaki kutlama sahneleri" width="100%">
+
+İlk milyon, birincilik, seçim, evlilik, doğum ve halka arz gibi anların kendi sahnesi var.
+
+**Şu an:** son sürüm v29. Oyun artık hareketli ve kutlamalı; sırada telefon düzeltmeleri ve yeni çizimler var.<br>
 **Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

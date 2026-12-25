@@ -39,6 +39,10 @@ Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karş�
 
 Sırada bunlar var: her sekmenin ve her rakibin kendi dünyası. Hepsi üç boyutlu kurulup çizildi, yakında oyunda.
 
+<img src="gorseller/luks-esyalar.jpg" alt="Yat, özel jet, klasik arabalar, sahil köşkü, saat ve tablo" width="100%">
+
+Kazandıkça alınabilen lüks eşyalar da kendi resimleriyle geliyor.
+
 **Şu an:** son sürüm v29.1. Oyun hareketli ve kutlamalı, artık karakterinin büyük portresiyle açılıyor; sırada çok daha büyük bir hareket sürümü var.<br>
 **Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
 

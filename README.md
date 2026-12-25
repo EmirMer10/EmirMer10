@@ -29,6 +29,8 @@ Küçük bir sermayeyle başlayıp kendi servetini kurduğun, sıra tabanlı bir
 
 Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karşında on rakip var.
 
+<img src="gorseller/karsilama.jpg" alt="Yeni oyundaki kısa karşılama ekranı" width="100%">
+
 <img src="gorseller/kutlamalar.jpg" alt="Büyük anlardaki kutlama sahneleri" width="100%">
 
 İlk milyon, birincilik, seçim, evlilik, doğum ve halka arz gibi anların kendi sahnesi var.
@@ -37,7 +39,7 @@ Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karş�
 
 Sırada bunlar var: her sekmenin ve her rakibin kendi dünyası. Hepsi üç boyutlu kurulup çizildi, yakında oyunda.
 
-**Şu an:** son sürüm v29. Oyun artık hareketli ve kutlamalı; yirmi beş yeni çizim hazır, sırada telefon düzeltmeleri ve daha büyük kutlamalar var.<br>
+**Şu an:** son sürüm v29.1. Oyun hareketli ve kutlamalı, artık karakterinin büyük portresiyle açılıyor; sırada çok daha büyük bir hareket sürümü var.<br>
 **Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

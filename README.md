@@ -33,7 +33,11 @@ Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karş�
 
 İlk milyon, birincilik, seçim, evlilik, doğum ve halka arz gibi anların kendi sahnesi var.
 
-**Şu an:** son sürüm v29. Oyun artık hareketli ve kutlamalı; sırada telefon düzeltmeleri ve yeni çizimler var.<br>
+<img src="gorseller/sahneler.jpg" alt="Sekmelerin ve rakiplerin yeni sahneleri" width="100%">
+
+Sırada bunlar var: her sekmenin ve her rakibin kendi dünyası. Hepsi üç boyutlu kurulup çizildi, yakında oyunda.
+
+**Şu an:** son sürüm v29. Oyun artık hareketli ve kutlamalı; yirmi beş yeni çizim hazır, sırada telefon düzeltmeleri ve daha büyük kutlamalar var.<br>
 **Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.

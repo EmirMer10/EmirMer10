@@ -33,7 +33,7 @@ Sekiz karakterden birini seçiyorsun, o da seninle birlikte yaşlanıyor. Karş�
 
 <img src="gorseller/kutlamalar.jpg" alt="Büyük anlardaki kutlama sahneleri" width="100%">
 
-İlk milyon, birincilik, seçim, evlilik, doğum ve halka arz gibi anların kendi sahnesi var.
+Büyük anların her biri kendi sahnesiyle geliyor. Oyunda 82 ayrı hareket var ve hiçbiri ötekine benzemiyor.
 
 <img src="gorseller/sahneler.jpg" alt="Sekmelerin ve rakiplerin yeni sahneleri" width="100%">
 
@@ -43,8 +43,8 @@ Sırada bunlar var: her sekmenin ve her rakibin kendi dünyası. Hepsi üç boyu
 
 Kazandıkça alınabilen lüks eşyalar da kendi resimleriyle geliyor.
 
-**Şu an:** son sürüm v29.1. Oyun hareketli ve kutlamalı, artık karakterinin büyük portresiyle açılıyor; sırada çok daha büyük bir hareket sürümü var.<br>
-**Sırada:** ayrıntılı rakipler, şehir haritası ve kendi ekranı olan büyük işletmeler.
+**Şu an:** son sürüm v30. Bütün hareketler ve kutlamalar baştan yapıldı; yeni rakip yüzleri ve sahneler de hazır.<br>
+**Sırada:** gizli bilgileri olan ayrıntılı rakipler ve bütün yeni resimler, sonra şehir haritası ve kendi ekranı olan büyük işletmeler.
 
 Oyun henüz yayında değil, bu yüzden deposu şimdilik gizli.
 
